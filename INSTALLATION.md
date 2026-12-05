@@ -29,4 +29,4 @@ Notes
 
 - Secrets and credentials must never be committed to GitHub.
 - ARTEX is running locally.
-- LLM provider integration is not configured yet.
+- Local Ollama integration configured and verified. See OLLAMA-INTEGRATION.md.

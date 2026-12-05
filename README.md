@@ -12,18 +12,36 @@ Project Objectives
 
 Lab Environment
 
-- OS: Kali Linux
+- Host OS: Windows 11
+- Analysis VM: Kali Linux
 - Platform: ARTEX
-- Focus: Detection Engineering
-- Approach: Controlled lab testing
+- Deployment: Docker Compose
+- Local LLM: Ollama
+- Model: Qwen3.5 4.2B (Q4_K_M)
+- Integration profile: Ghost01
+
+Project Architecture
+
+- ARTEX runs inside the Kali Linux VM.
+- Ollama runs on the Windows host.
+- ARTEX communicates with Ollama through the local virtual network.
+- Ghost01 is the configured ARTEX LLM profile.
+
+Documentation
+
+- INSTALLATION.md — ARTEX installation.
+- OLLAMA-INTEGRATION.md — Local Ollama integration and verification.
 
 Project Phases
 
-Phase 1: ARTEX installation and environment setup.
+Phase 1: ARTEX installation and environment setup — Completed.
 Phase 2: Adversary technique analysis and telemetry collection.
 Phase 3: Detection development and validation.
 Phase 4: Documentation and GitHub publication.
 
 Project Status
 
-Phase 1: In Progress
+Phase 1 completed.
+Phase 2 is next.
+
+All testing is conducted in a controlled lab environment.
